@@ -1,0 +1,58 @@
+[
+    {
+        "jogador1": "Leticia",
+        "jogador2": "Gustavo",
+        "escolha_j1": "pedra",
+        "escolha_j2": "tesoura",
+        "resultado": "jogador1",
+        "data": "2025-12-09T11:48:19.976Z"
+    },
+    {
+        "jogador1": "leticia",
+        "jogador2": "Gustavo",
+        "escolha_j1": "papel",
+        "escolha_j2": "tesoura",
+        "resultado": "jogador2",
+        "data": "2025-12-09T11:50:03.930Z"
+    },
+    {
+        "jogador1": "Leticia",
+        "jogador2": "Gustavo",
+        "escolha_j1": "pedra",
+        "escolha_j2": "papel",
+        "resultado": "jogador2",
+        "data": "2025-12-09T11:52:44.285Z"
+    },
+    {
+        "jogador1": "leticia",
+        "jogador2": "Gustavo",
+        "escolha_j1": "tesoua",
+        "escolha_j2": "pedra",
+        "resultado": "jogador2",
+        "data": "2025-12-09T11:53:20.908Z"
+    },
+    {
+        "jogador1": "leticia",
+        "jogador2": "Gustavo",
+        "escolha_j1": "papel",
+        "escolha_j2": "papel",
+        "resultado": "empate",
+        "data": "2025-12-09T11:54:05.490Z"
+    },
+    {
+        "jogador1": "Leticia",
+        "jogador2": "GUstavo",
+        "escolha_j1": "pedra",
+        "escolha_j2": "papel",
+        "resultado": "jogador2",
+        "data": "2025-12-09T11:54:36.048Z"
+    },
+    {
+        "jogador1": "Leticia",
+        "jogador2": "Gustavo",
+        "escolha_j1": "papel",
+        "escolha_j2": "pedra",
+        "resultado": "jogador1",
+        "data": "2025-12-09T11:58:51.509Z"
+    }
+]
